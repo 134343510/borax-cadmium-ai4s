@@ -1,0 +1,46 @@
+{
+  "source_file": "毕设数据.xlsx",
+  "sha256": "1e1ff6e6d9e3d7850f196d0c68c79ccee076a1f5e0ddabc4ae08a2107dd21f76",
+  "records_extracted": 201,
+  "row_definition": "One recorded endpoint value from a pot experiment with 6 pots per treatment, as confirmed by the user on 2026-12-17. Actual available counts vary by assay. Cross-assay pairing is not assumed.",
+  "extraction": "Values read from primary assay tables. Summary tables and Sheet1/Sheet2 are used for audit, not as added observations.",
+  "formula_checks": [
+    {
+      "name": "root_fraction_formula_recalculation",
+      "n_values": 27,
+      "max_absolute_difference": 4.263256414560601e-14,
+      "scope": "arithmetic only; dilution and calibration metadata require confirmation"
+    },
+    {
+      "name": "shoot_fraction_formula_recalculation",
+      "n_values": 36,
+      "max_absolute_difference": 4.618527782440651e-14,
+      "scope": "arithmetic only; dilution and calibration metadata require confirmation"
+    }
+  ],
+  "audit_examples": [
+    {
+      "sheet": "Sheet1",
+      "cell": "E5",
+      "formula": "=AVERAGE(E2:E4)",
+      "effect": "An aggregate mean appears among potential sample rows."
+    },
+    {
+      "sheet": "Sheet1",
+      "cell": "J2",
+      "formula": "=I:I/N:N",
+      "effect": "The shoot wall fraction references column N (H2O2), producing a proportion above 1."
+    },
+    {
+      "sheet": "叶片过氧化氢含量",
+      "cells": "A2:B19 versus D2:E18",
+      "effect": "The display subset omits CK-5 and B2-6. All 18 primary records are retained."
+    },
+    {
+      "sheet": "叶片超氧阴离子",
+      "cell": "E1",
+      "value": "O2.-(μmol/g FW)",
+      "effect": "Workbook uses µmol/g FW, thesis prose uses U/g FW. The unit is explicitly flagged."
+    }
+  ]
+}

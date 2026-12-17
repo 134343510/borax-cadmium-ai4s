@@ -1,0 +1,67 @@
+{
+  "figure_id": "fig4-boron",
+  "claim": "Measured pot responses and their uncertainty, interpreted within the assay and metadata limitations.",
+  "palette": {
+    "CK": "#697571",
+    "B1": "#0072B2",
+    "B2": "#D55E00"
+  },
+  "panels": [
+    {
+      "id": "a",
+      "mark": "dot",
+      "evidence": "data/observations.csv and results/analysis.json, b_concentration, root",
+      "x": {
+        "label": "Treatment",
+        "scale": "categorical"
+      },
+      "y": {
+        "label": "b_concentration (mg/kg DW)",
+        "unit": "mg/kg DW",
+        "scale": "linear",
+        "limits": [
+          0,
+          28.679100777929687
+        ]
+      },
+      "group_colours": {
+        "CK": "#697571",
+        "B1": "#0072B2",
+        "B2": "#D55E00"
+      },
+      "inference": true,
+      "independent_unit": "pot",
+      "analysis_unit": "pot",
+      "error_bars": true,
+      "interval_definition": "Two-sided 95% Student t confidence interval for the mean across measured pots"
+    },
+    {
+      "id": "b",
+      "mark": "dot",
+      "evidence": "data/observations.csv and results/analysis.json, b_concentration, shoot",
+      "x": {
+        "label": "Treatment",
+        "scale": "categorical"
+      },
+      "y": {
+        "label": "b_concentration (mg/kg DW)",
+        "unit": "mg/kg DW",
+        "scale": "linear",
+        "limits": [
+          0,
+          24.90334355253072
+        ]
+      },
+      "group_colours": {
+        "CK": "#697571",
+        "B1": "#0072B2",
+        "B2": "#D55E00"
+      },
+      "inference": true,
+      "independent_unit": "pot",
+      "analysis_unit": "pot",
+      "error_bars": true,
+      "interval_definition": "Two-sided 95% Student t confidence interval for the mean across measured pots"
+    }
+  ]
+}

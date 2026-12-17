@@ -1,0 +1,123 @@
+{
+  "figure_id": "fig1-growth-cadmium",
+  "claim": "Measured pot responses and their uncertainty, interpreted within the assay and metadata limitations.",
+  "palette": {
+    "CK": "#697571",
+    "B1": "#0072B2",
+    "B2": "#D55E00"
+  },
+  "panels": [
+    {
+      "id": "a",
+      "mark": "dot",
+      "evidence": "data/observations.csv and results/analysis.json, fresh_weight, root",
+      "x": {
+        "label": "Treatment",
+        "scale": "categorical"
+      },
+      "y": {
+        "label": "fresh_weight (g)",
+        "unit": "g",
+        "scale": "linear",
+        "limits": [
+          0,
+          8.179311561876409
+        ]
+      },
+      "group_colours": {
+        "CK": "#697571",
+        "B1": "#0072B2",
+        "B2": "#D55E00"
+      },
+      "inference": true,
+      "independent_unit": "pot",
+      "analysis_unit": "pot",
+      "error_bars": true,
+      "interval_definition": "Two-sided 95% Student t confidence interval for the mean across measured pots"
+    },
+    {
+      "id": "b",
+      "mark": "dot",
+      "evidence": "data/observations.csv and results/analysis.json, fresh_weight, shoot",
+      "x": {
+        "label": "Treatment",
+        "scale": "categorical"
+      },
+      "y": {
+        "label": "fresh_weight (g)",
+        "unit": "g",
+        "scale": "linear",
+        "limits": [
+          0,
+          32.78589125384379
+        ]
+      },
+      "group_colours": {
+        "CK": "#697571",
+        "B1": "#0072B2",
+        "B2": "#D55E00"
+      },
+      "inference": true,
+      "independent_unit": "pot",
+      "analysis_unit": "pot",
+      "error_bars": true,
+      "interval_definition": "Two-sided 95% Student t confidence interval for the mean across measured pots"
+    },
+    {
+      "id": "c",
+      "mark": "dot",
+      "evidence": "data/observations.csv and results/analysis.json, cd_concentration, root",
+      "x": {
+        "label": "Treatment",
+        "scale": "categorical"
+      },
+      "y": {
+        "label": "cd_concentration (µg/g DW)",
+        "unit": "µg/g DW",
+        "scale": "linear",
+        "limits": [
+          0,
+          64.67872030351776
+        ]
+      },
+      "group_colours": {
+        "CK": "#697571",
+        "B1": "#0072B2",
+        "B2": "#D55E00"
+      },
+      "inference": true,
+      "independent_unit": "pot",
+      "analysis_unit": "pot",
+      "error_bars": true,
+      "interval_definition": "Two-sided 95% Student t confidence interval for the mean across measured pots"
+    },
+    {
+      "id": "d",
+      "mark": "dot",
+      "evidence": "data/observations.csv and results/analysis.json, cd_concentration, shoot",
+      "x": {
+        "label": "Treatment",
+        "scale": "categorical"
+      },
+      "y": {
+        "label": "cd_concentration (µg/g DW)",
+        "unit": "µg/g DW",
+        "scale": "linear",
+        "limits": [
+          0,
+          0.3788400004073158
+        ]
+      },
+      "group_colours": {
+        "CK": "#697571",
+        "B1": "#0072B2",
+        "B2": "#D55E00"
+      },
+      "inference": true,
+      "independent_unit": "pot",
+      "analysis_unit": "pot",
+      "error_bars": true,
+      "interval_definition": "Two-sided 95% Student t confidence interval for the mean across measured pots"
+    }
+  ]
+}

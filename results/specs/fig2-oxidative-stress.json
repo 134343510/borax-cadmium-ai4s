@@ -1,0 +1,95 @@
+{
+  "figure_id": "fig2-oxidative-stress",
+  "claim": "Measured pot responses and their uncertainty, interpreted within the assay and metadata limitations.",
+  "palette": {
+    "CK": "#697571",
+    "B1": "#0072B2",
+    "B2": "#D55E00"
+  },
+  "panels": [
+    {
+      "id": "a",
+      "mark": "dot",
+      "evidence": "data/observations.csv and results/analysis.json, mda, shoot",
+      "x": {
+        "label": "Treatment",
+        "scale": "categorical"
+      },
+      "y": {
+        "label": "mda (µmol/g FW)",
+        "unit": "µmol/g FW",
+        "scale": "linear",
+        "limits": [
+          0,
+          0.041143400460996724
+        ]
+      },
+      "group_colours": {
+        "CK": "#697571",
+        "B1": "#0072B2",
+        "B2": "#D55E00"
+      },
+      "inference": true,
+      "independent_unit": "pot",
+      "analysis_unit": "pot",
+      "error_bars": true,
+      "interval_definition": "Two-sided 95% Student t confidence interval for the mean across measured pots"
+    },
+    {
+      "id": "b",
+      "mark": "dot",
+      "evidence": "data/observations.csv and results/analysis.json, h2o2, shoot",
+      "x": {
+        "label": "Treatment",
+        "scale": "categorical"
+      },
+      "y": {
+        "label": "h2o2 (µmol/g FW)",
+        "unit": "µmol/g FW",
+        "scale": "linear",
+        "limits": [
+          0,
+          10.606324440453944
+        ]
+      },
+      "group_colours": {
+        "CK": "#697571",
+        "B1": "#0072B2",
+        "B2": "#D55E00"
+      },
+      "inference": true,
+      "independent_unit": "pot",
+      "analysis_unit": "pot",
+      "error_bars": true,
+      "interval_definition": "Two-sided 95% Student t confidence interval for the mean across measured pots"
+    },
+    {
+      "id": "c",
+      "mark": "dot",
+      "evidence": "data/observations.csv and results/analysis.json, superoxide, shoot",
+      "x": {
+        "label": "Treatment",
+        "scale": "categorical"
+      },
+      "y": {
+        "label": "superoxide (workbook µmol/g FW)",
+        "unit": "workbook µmol/g FW",
+        "scale": "linear",
+        "limits": [
+          0,
+          4.284311872606776
+        ]
+      },
+      "group_colours": {
+        "CK": "#697571",
+        "B1": "#0072B2",
+        "B2": "#D55E00"
+      },
+      "inference": true,
+      "independent_unit": "pot",
+      "analysis_unit": "pot",
+      "error_bars": true,
+      "interval_definition": "Two-sided 95% Student t confidence interval for the mean across measured pots"
+    }
+  ]
+}

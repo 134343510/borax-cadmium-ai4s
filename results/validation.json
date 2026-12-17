@@ -1,0 +1,43 @@
+{
+  "source_records": 201,
+  "derived_fraction_values": 63,
+  "main_comparisons": 18,
+  "holm_family": 18,
+  "all_numbers_finite": true,
+  "max_fraction_sum_error": 1.4210854715202004e-14,
+  "figure_checks": [
+    {
+      "figure": "fig1-growth-cadmium",
+      "width_mm": 183.0,
+      "height_mm": 148.0,
+      "text_outside_canvas": [],
+      "caption": "Points represent available pot observations. Offset crossbars show means and two-sided 95% t confidence intervals. Fresh weight n=6 per group, Cd concentration n=4. Root and shoot Cd axes use different ranges; compare values within panels."
+    },
+    {
+      "figure": "fig2-oxidative-stress",
+      "width_mm": 183.0,
+      "height_mm": 78.0,
+      "text_outside_canvas": [],
+      "caption": "All 6 recorded observations per group are retained. Crossbars show mean and 95% t CI. Superoxide units follow the workbook and require reconciliation with the thesis prose, which uses U/g FW."
+    },
+    {
+      "figure": "fig3-fraction-shares",
+      "width_mm": 183.0,
+      "height_mm": 148.0,
+      "text_outside_canvas": [],
+      "caption": "Proportions use each record’s F1+F2+F3 sum. Points are available records; crossbars show mean ± SD. Root n=3, shoot n=4 per group. Unit and recovery metadata need confirmation before interpreting absolute amounts or a mass balance."
+    },
+    {
+      "figure": "fig4-boron",
+      "width_mm": 183.0,
+      "height_mm": 85.0,
+      "text_outside_canvas": [],
+      "caption": "Available pot observations and mean with 95% t CI. n=4 per treatment and tissue. This figure documents the measured B exposure response."
+    }
+  ],
+  "unique_measurements_checked": 201,
+  "means_sd_independently_checked": 45,
+  "contrasts_cross_checked_with_scipy_ttest_ind": 18,
+  "fraction_sample_sums_checked": 21,
+  "status": "passed"
+}

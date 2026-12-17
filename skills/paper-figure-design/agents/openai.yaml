@@ -1,0 +1,4 @@
+interface:
+  display_name: "科研论文配图设计"
+  short_description: "先明确科学结论与证据，再设计论文图形、多面板布局和统一配色，并主动检查误导性呈现"
+  default_prompt: "请使用 $paper-figure-design，根据论文结论和数据设计科研配图，审查证据、统计表达、布局与颜色，并修复不合理设计。"

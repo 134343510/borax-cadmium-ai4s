@@ -1,0 +1,66 @@
+{
+  "desktopOverflow": false,
+  "mobileOverflow": false,
+  "endpointChecks": [
+    {
+      "index": 0,
+      "traces": 6,
+      "rows": 18,
+      "effect": "+81.0%"
+    },
+    {
+      "index": 1,
+      "traces": 6,
+      "rows": 18,
+      "effect": "+54.5%"
+    },
+    {
+      "index": 2,
+      "traces": 6,
+      "rows": 12,
+      "effect": "−44.8%"
+    },
+    {
+      "index": 3,
+      "traces": 6,
+      "rows": 12,
+      "effect": "−35.9%"
+    },
+    {
+      "index": 4,
+      "traces": 6,
+      "rows": 18,
+      "effect": "−34.2%"
+    },
+    {
+      "index": 5,
+      "traces": 6,
+      "rows": 18,
+      "effect": "−39.1%"
+    },
+    {
+      "index": 6,
+      "traces": 6,
+      "rows": 18,
+      "effect": "−47.8%"
+    },
+    {
+      "index": 7,
+      "traces": 6,
+      "rows": 12,
+      "effect": "+170.8%"
+    },
+    {
+      "index": 8,
+      "traces": 6,
+      "rows": 12,
+      "effect": "+97.1%"
+    }
+  ],
+  "observationsTogglePassed": true,
+  "localResourcesChecked": 19,
+  "allFigureImagesDecoded": true,
+  "auditExpansion": true,
+  "uncaughtJavaScriptErrors": [],
+  "status": "passed"
+}

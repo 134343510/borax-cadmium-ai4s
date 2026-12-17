@@ -1,0 +1,202 @@
+﻿metric,tissue,group,record_id,value,unit,source_sheet,source_cell,derivation
+fresh_weight,root,CK,CK-1,4.072,g,白菜鲜重,B2,as_recorded
+fresh_weight,shoot,CK,CK-1,19.3,g,白菜鲜重,C2,as_recorded
+mda,shoot,CK,CK-1,0.0312350291065553,µmol/g FW,叶片MDA,G2,=F2*0.004*8/B2/1.5
+h2o2,shoot,CK,CK-1,7.92,µmol/g FW,叶片过氧化氢含量,B2,as_recorded
+superoxide,shoot,CK,CK-1,2.43342902711324,workbook µmol/g FW,叶片超氧阴离子,E2,as_recorded
+fresh_weight,root,CK,CK-2,4.0459,g,白菜鲜重,B3,as_recorded
+fresh_weight,shoot,CK,CK-2,19.61,g,白菜鲜重,C3,as_recorded
+mda,shoot,CK,CK-2,0.0280700038211693,µmol/g FW,叶片MDA,G3,=F3*0.004*8/B3/1.5
+h2o2,shoot,CK,CK-2,8.05,µmol/g FW,叶片过氧化氢含量,B3,as_recorded
+superoxide,shoot,CK,CK-2,2.81993846153846,workbook µmol/g FW,叶片超氧阴离子,E3,as_recorded
+fresh_weight,root,CK,CK-3,3.5457,g,白菜鲜重,B4,as_recorded
+fresh_weight,shoot,CK,CK-3,16.73,g,白菜鲜重,C4,as_recorded
+mda,shoot,CK,CK-3,0.034730498687664,µmol/g FW,叶片MDA,G4,=F4*0.004*8/B4/1.5
+h2o2,shoot,CK,CK-3,7.51,µmol/g FW,叶片过氧化氢含量,B4,as_recorded
+superoxide,shoot,CK,CK-3,2.87207771858352,workbook µmol/g FW,叶片超氧阴离子,E4,as_recorded
+fresh_weight,root,CK,CK-4,2.636,g,白菜鲜重,B5,as_recorded
+fresh_weight,shoot,CK,CK-4,14.34,g,白菜鲜重,C5,as_recorded
+mda,shoot,CK,CK-4,0.0304205167858754,µmol/g FW,叶片MDA,G5,=F5*0.004*8/B5/1.5
+h2o2,shoot,CK,CK-4,9.02,µmol/g FW,叶片过氧化氢含量,B5,as_recorded
+superoxide,shoot,CK,CK-4,3.83605884365378,workbook µmol/g FW,叶片超氧阴离子,E5,as_recorded
+fresh_weight,root,CK,CK-5,4.1286,g,白菜鲜重,B6,as_recorded
+fresh_weight,shoot,CK,CK-5,17.98,g,白菜鲜重,C6,as_recorded
+mda,shoot,CK,CK-5,0.0359255339996081,µmol/g FW,叶片MDA,G6,=F6*0.004*8/B6/1.5
+h2o2,shoot,CK,CK-5,5.12,µmol/g FW,叶片过氧化氢含量,B6,as_recorded
+superoxide,shoot,CK,CK-5,2.82428351309707,workbook µmol/g FW,叶片超氧阴离子,E6,as_recorded
+fresh_weight,root,CK,CK-6,3.756,g,白菜鲜重,B7,as_recorded
+fresh_weight,shoot,CK,CK-6,17.82,g,白菜鲜重,C7,as_recorded
+mda,shoot,CK,CK-6,0.0348327938727939,µmol/g FW,叶片MDA,G7,=F7*0.004*8/B7/1.5
+h2o2,shoot,CK,CK-6,8.85,µmol/g FW,叶片过氧化氢含量,B7,as_recorded
+superoxide,shoot,CK,CK-6,3.84492939666239,workbook µmol/g FW,叶片超氧阴离子,E7,as_recorded
+fresh_weight,root,B1,B1-1,5.3313,g,白菜鲜重,B8,as_recorded
+fresh_weight,shoot,B1,B1-1,19.37,g,白菜鲜重,C8,as_recorded
+mda,shoot,B1,B1-1,0.0242330218068536,µmol/g FW,叶片MDA,G8,=F8*0.004*8/B8/1.5
+h2o2,shoot,B1,B1-1,6.82,µmol/g FW,叶片过氧化氢含量,B8,as_recorded
+superoxide,shoot,B1,B1-1,2.195456,workbook µmol/g FW,叶片超氧阴离子,E8,as_recorded
+fresh_weight,root,B1,B1-2,4.3982,g,白菜鲜重,B9,as_recorded
+fresh_weight,shoot,B1,B1-2,21.63,g,白菜鲜重,C9,as_recorded
+mda,shoot,B1,B1-2,0.027503287250384,µmol/g FW,叶片MDA,G9,=F9*0.004*8/B9/1.5
+h2o2,shoot,B1,B1-2,6.28,µmol/g FW,叶片过氧化氢含量,B9,as_recorded
+superoxide,shoot,B1,B1-2,1.98851174934726,workbook µmol/g FW,叶片超氧阴离子,E9,as_recorded
+fresh_weight,root,B1,B1-3,5.3356,g,白菜鲜重,B10,as_recorded
+fresh_weight,shoot,B1,B1-3,20.53,g,白菜鲜重,C10,as_recorded
+mda,shoot,B1,B1-3,0.0286206751054852,µmol/g FW,叶片MDA,G10,=F10*0.004*8/B10/1.5
+h2o2,shoot,B1,B1-3,6.31,µmol/g FW,叶片过氧化氢含量,B10,as_recorded
+superoxide,shoot,B1,B1-3,1.93463705667882,workbook µmol/g FW,叶片超氧阴离子,E10,as_recorded
+fresh_weight,root,B1,B1-4,4.9242,g,白菜鲜重,B11,as_recorded
+fresh_weight,shoot,B1,B1-4,19.72,g,白菜鲜重,C11,as_recorded
+mda,shoot,B1,B1-4,0.0278872767137422,µmol/g FW,叶片MDA,G11,=F11*0.004*8/B11/1.5
+h2o2,shoot,B1,B1-4,5.92,µmol/g FW,叶片过氧化氢含量,B11,as_recorded
+superoxide,shoot,B1,B1-4,2.47110064743967,workbook µmol/g FW,叶片超氧阴离子,E11,as_recorded
+fresh_weight,root,B1,B1-5,5.7172,g,白菜鲜重,B12,as_recorded
+fresh_weight,shoot,B1,B1-5,23.99,g,白菜鲜重,C12,as_recorded
+mda,shoot,B1,B1-5,0.0277580324437467,µmol/g FW,叶片MDA,G12,=F12*0.004*8/B12/1.5
+h2o2,shoot,B1,B1-5,5.98,µmol/g FW,叶片过氧化氢含量,B12,as_recorded
+superoxide,shoot,B1,B1-5,2.18776513987089,workbook µmol/g FW,叶片超氧阴离子,E12,as_recorded
+fresh_weight,root,B1,B1-6,5.215,g,白菜鲜重,B13,as_recorded
+fresh_weight,shoot,B1,B1-6,22.53,g,白菜鲜重,C13,as_recorded
+mda,shoot,B1,B1-6,0.0242316476780598,µmol/g FW,叶片MDA,G13,=F13*0.004*8/B13/1.5
+h2o2,shoot,B1,B1-6,6.54,µmol/g FW,叶片过氧化氢含量,B13,as_recorded
+superoxide,shoot,B1,B1-6,2.72632283991962,workbook µmol/g FW,叶片超氧阴离子,E13,as_recorded
+fresh_weight,root,B2,B2-1,6.59,g,白菜鲜重,B14,as_recorded
+fresh_weight,shoot,B2,B2-1,28.34,g,白菜鲜重,C14,as_recorded
+mda,shoot,B2,B2-1,0.0219864199935086,µmol/g FW,叶片MDA,G14,=F14*0.004*8/B14/1.5
+h2o2,shoot,B2,B2-1,4.18,µmol/g FW,叶片过氧化氢含量,B14,as_recorded
+superoxide,shoot,B2,B2-1,1.80986046511628,workbook µmol/g FW,叶片超氧阴离子,E14,as_recorded
+fresh_weight,root,B2,B2-2,7.0603,g,白菜鲜重,B15,as_recorded
+fresh_weight,shoot,B2,B2-2,25.77,g,白菜鲜重,C15,as_recorded
+mda,shoot,B2,B2-2,0.0159964617886179,µmol/g FW,叶片MDA,G15,=F15*0.004*8/B15/1.5
+h2o2,shoot,B2,B2-2,4.56,µmol/g FW,叶片过氧化氢含量,B15,as_recorded
+superoxide,shoot,B2,B2-2,1.66244146113019,workbook µmol/g FW,叶片超氧阴离子,E15,as_recorded
+fresh_weight,root,B2,B2-3,6.5133,g,白菜鲜重,B16,as_recorded
+fresh_weight,shoot,B2,B2-3,27.02,g,白菜鲜重,C16,as_recorded
+mda,shoot,B2,B2-3,0.022761439453638,µmol/g FW,叶片MDA,G16,=F16*0.004*8/B16/1.5
+h2o2,shoot,B2,B2-3,4.08,µmol/g FW,叶片过氧化氢含量,B16,as_recorded
+superoxide,shoot,B2,B2-3,1.99585036152153,workbook µmol/g FW,叶片超氧阴离子,E16,as_recorded
+fresh_weight,root,B2,B2-4,6.2932,g,白菜鲜重,B17,as_recorded
+fresh_weight,shoot,B2,B2-4,26.71,g,白菜鲜重,C17,as_recorded
+mda,shoot,B2,B2-4,0.0226486934093532,µmol/g FW,叶片MDA,G17,=F17*0.004*8/B17/1.5
+h2o2,shoot,B2,B2-4,5.12,µmol/g FW,叶片过氧化氢含量,B17,as_recorded
+superoxide,shoot,B2,B2-4,1.90932286555447,workbook µmol/g FW,叶片超氧阴离子,E17,as_recorded
+fresh_weight,root,B2,B2-5,7.3044,g,白菜鲜重,B18,as_recorded
+fresh_weight,shoot,B2,B2-5,26.6,g,白菜鲜重,C18,as_recorded
+mda,shoot,B2,B2-5,0.0206609629771725,µmol/g FW,叶片MDA,G18,=F18*0.004*8/B18/1.5
+h2o2,shoot,B2,B2-5,4.36,µmol/g FW,叶片过氧化氢含量,B18,as_recorded
+superoxide,shoot,B2,B2-5,0.915637008572273,workbook µmol/g FW,叶片超氧阴离子,E18,as_recorded
+fresh_weight,root,B2,B2-6,6.383,g,白菜鲜重,B19,as_recorded
+fresh_weight,shoot,B2,B2-6,29.02,g,白菜鲜重,C19,as_recorded
+mda,shoot,B2,B2-6,0.0243567581907415,µmol/g FW,叶片MDA,G19,=F19*0.004*8/B19/1.5
+h2o2,shoot,B2,B2-6,5.98,µmol/g FW,叶片过氧化氢含量,B19,as_recorded
+superoxide,shoot,B2,B2-6,1.42936010037641,workbook µmol/g FW,叶片超氧阴离子,E19,as_recorded
+cd_concentration,root,CK,CK-1,55.0718441743066,µg/g DW,根叶硼镉含量,E2,=C2*0.01*50/(10*B2)
+cd_concentration,shoot,CK,CK-1,0.293896479665561,µg/g DW,根叶硼镉含量,K2,=I2*0.01*50/(10*H2)
+b_concentration,root,CK,CK-1,7.96263447870335,mg/kg DW,根叶硼镉含量,F2,=D2*0.01*50/(10*B2)
+b_concentration,shoot,CK,CK-1,10.2679159066006,mg/kg DW,根叶硼镉含量,L2,=J2*0.01*50/(10*H2)
+cd_concentration,root,CK,CK-2,47.6623626211778,µg/g DW,根叶硼镉含量,E3,=C3*0.01*50/(10*B3)
+cd_concentration,shoot,CK,CK-2,0.326015611399488,µg/g DW,根叶硼镉含量,K3,=I3*0.01*50/(10*H3)
+b_concentration,root,CK,CK-2,6.84909439991572,mg/kg DW,根叶硼镉含量,F3,=D3*0.01*50/(10*B3)
+b_concentration,shoot,CK,CK-2,10.4203017738966,mg/kg DW,根叶硼镉含量,L3,=J3*0.01*50/(10*H3)
+cd_concentration,root,CK,CK-3,46.5148595865529,µg/g DW,根叶硼镉含量,E4,=C4*0.01*50/(10*B4)
+cd_concentration,shoot,CK,CK-3,0.2782850500875,µg/g DW,根叶硼镉含量,K4,=I4*0.01*50/(10*H4)
+b_concentration,root,CK,CK-3,8.23408419775531,mg/kg DW,根叶硼镉含量,F4,=D4*0.01*50/(10*B4)
+b_concentration,shoot,CK,CK-3,10.0451009733772,mg/kg DW,根叶硼镉含量,L4,=J4*0.01*50/(10*H4)
+cd_concentration,root,CK,CK-4,42.6435886996111,µg/g DW,根叶硼镉含量,E5,=C5*0.01*50/(10*B5)
+cd_concentration,shoot,CK,CK-4,0.285159362549801,µg/g DW,根叶硼镉含量,K5,=I5*0.01*50/(10*H5)
+b_concentration,root,CK,CK-4,8.85795814425595,mg/kg DW,根叶硼镉含量,F5,=D5*0.01*50/(10*B5)
+b_concentration,shoot,CK,CK-4,9.6246015936255,mg/kg DW,根叶硼镉含量,L5,=J5*0.01*50/(10*H5)
+cd_concentration,root,B1,B1-1,34.8012382346114,µg/g DW,根叶硼镉含量,E6,=C6*0.01*50/(10*B6)
+cd_concentration,shoot,B1,B1-1,0.255421352415172,µg/g DW,根叶硼镉含量,K6,=I6*0.01*50/(10*H6)
+b_concentration,root,B1,B1-1,11.555212404776,mg/kg DW,根叶硼镉含量,F6,=D6*0.01*50/(10*B6)
+b_concentration,shoot,B1,B1-1,16.2478404868411,mg/kg DW,根叶硼镉含量,L6,=J6*0.01*50/(10*H6)
+cd_concentration,root,B1,B1-2,36.2876807034439,µg/g DW,根叶硼镉含量,E7,=C7*0.01*50/(10*B7)
+cd_concentration,shoot,B1,B1-2,0.239044417796708,µg/g DW,根叶硼镉含量,K7,=I7*0.01*50/(10*H7)
+b_concentration,root,B1,B1-2,12.3944882179039,mg/kg DW,根叶硼镉含量,F7,=D7*0.01*50/(10*B7)
+b_concentration,shoot,B1,B1-2,14.7932686452375,mg/kg DW,根叶硼镉含量,L7,=J7*0.01*50/(10*H7)
+cd_concentration,root,B1,B1-3,32.2690791105947,µg/g DW,根叶硼镉含量,E8,=C8*0.01*50/(10*B8)
+cd_concentration,shoot,B1,B1-3,0.234531608959312,µg/g DW,根叶硼镉含量,K8,=I8*0.01*50/(10*H8)
+b_concentration,root,B1,B1-3,16.0133884198323,mg/kg DW,根叶硼镉含量,F8,=D8*0.01*50/(10*B8)
+b_concentration,shoot,B1,B1-3,14.9174898223411,mg/kg DW,根叶硼镉含量,L8,=J8*0.01*50/(10*H8)
+cd_concentration,root,B1,B1-4,36.6116561894806,µg/g DW,根叶硼镉含量,E9,=C9*0.01*50/(10*B9)
+cd_concentration,shoot,B1,B1-4,0.262528426697851,µg/g DW,根叶硼镉含量,K9,=I9*0.01*50/(10*H9)
+b_concentration,root,B1,B1-4,13.1311988805395,mg/kg DW,根叶硼镉含量,F9,=D9*0.01*50/(10*B9)
+b_concentration,shoot,B1,B1-4,15.555885394953,mg/kg DW,根叶硼镉含量,L9,=J9*0.01*50/(10*H9)
+cd_concentration,root,B2,B2-1,26.5627480627584,µg/g DW,根叶硼镉含量,E10,=C10*0.01*50/(10*B10)
+cd_concentration,shoot,B2,B2-1,0.199804914973104,µg/g DW,根叶硼镉含量,K10,=I10*0.01*50/(10*H10)
+b_concentration,root,B2,B2-1,24.1164381099766,mg/kg DW,根叶硼镉含量,F10,=D10*0.01*50/(10*B10)
+b_concentration,shoot,B2,B2-1,20.947544404642,mg/kg DW,根叶硼镉含量,L10,=J10*0.01*50/(10*H10)
+cd_concentration,root,B2,B2-2,29.6452000412036,µg/g DW,根叶硼镉含量,E11,=C11*0.01*50/(10*B11)
+cd_concentration,shoot,B2,B2-2,0.157794020588386,µg/g DW,根叶硼镉含量,K11,=I11*0.01*50/(10*H11)
+b_concentration,root,B2,B2-2,19.2955241062363,mg/kg DW,根叶硼镉含量,F11,=D11*0.01*50/(10*B11)
+b_concentration,shoot,B2,B2-2,18.6689708489085,mg/kg DW,根叶硼镉含量,L11,=J11*0.01*50/(10*H11)
+cd_concentration,root,B2,B2-3,25.437357223245,µg/g DW,根叶硼镉含量,E12,=C12*0.01*50/(10*B12)
+cd_concentration,shoot,B2,B2-3,0.18025640968654,µg/g DW,根叶硼镉含量,K12,=I12*0.01*50/(10*H12)
+b_concentration,root,B2,B2-3,20.6133649794586,mg/kg DW,根叶硼镉含量,F12,=D12*0.01*50/(10*B12)
+b_concentration,shoot,B2,B2-3,19.2307630719106,mg/kg DW,根叶硼镉含量,L12,=J12*0.01*50/(10*H12)
+cd_concentration,root,B2,B2-4,24.3519382696137,µg/g DW,根叶硼镉含量,E13,=C13*0.01*50/(10*B13)
+cd_concentration,shoot,B2,B2-4,0.220908028166994,µg/g DW,根叶硼镉含量,K13,=I13*0.01*50/(10*H13)
+b_concentration,root,B2,B2-4,22.3712335153077,mg/kg DW,根叶硼镉含量,F13,=D13*0.01*50/(10*B13)
+b_concentration,shoot,B2,B2-4,20.7017672136435,mg/kg DW,根叶硼镉含量,L13,=J13*0.01*50/(10*H13)
+fraction_wall,root,CK,CK-1,27.1016952671603,workbook mg/kg fresh sample,镉亚细胞分布,H16,=E16*10/B16/100
+fraction_organelle,root,CK,CK-1,2.0984575798809,workbook mg/kg fresh sample,镉亚细胞分布,I16,=F16*10/B16/100
+fraction_soluble,root,CK,CK-1,2.97739273585074,workbook mg/kg fresh sample,镉亚细胞分布,J16,=G16*10/B16/100
+fraction_wall,root,CK,CK-2,30.0244905236881,workbook mg/kg fresh sample,镉亚细胞分布,H17,=E17*10/B17/100
+fraction_organelle,root,CK,CK-2,1.50245799749785,workbook mg/kg fresh sample,镉亚细胞分布,I17,=F17*10/B17/100
+fraction_soluble,root,CK,CK-2,2.38573211513088,workbook mg/kg fresh sample,镉亚细胞分布,J17,=G17*10/B17/100
+fraction_wall,root,CK,CK-3,26.3492740909343,workbook mg/kg fresh sample,镉亚细胞分布,H18,=E18*10/B18/100
+fraction_organelle,root,CK,CK-3,1.59338850244194,workbook mg/kg fresh sample,镉亚细胞分布,I18,=F18*10/B18/100
+fraction_soluble,root,CK,CK-3,2.08747637102108,workbook mg/kg fresh sample,镉亚细胞分布,J18,=G18*10/B18/100
+fraction_wall,root,B1,B1-1,38.2269504950117,workbook mg/kg fresh sample,镉亚细胞分布,H19,=E19*10/B19/100
+fraction_organelle,root,B1,B1-1,1.00145090875711,workbook mg/kg fresh sample,镉亚细胞分布,I19,=F19*10/B19/100
+fraction_soluble,root,B1,B1-1,2.77204855956491,workbook mg/kg fresh sample,镉亚细胞分布,J19,=G19*10/B19/100
+fraction_wall,root,B1,B1-2,34.8928378781436,workbook mg/kg fresh sample,镉亚细胞分布,H20,=E20*10/B20/100
+fraction_organelle,root,B1,B1-2,0.725895816913706,workbook mg/kg fresh sample,镉亚细胞分布,I20,=F20*10/B20/100
+fraction_soluble,root,B1,B1-2,2.57095193358288,workbook mg/kg fresh sample,镉亚细胞分布,J20,=G20*10/B20/100
+fraction_wall,root,B1,B1-3,37.2083327982372,workbook mg/kg fresh sample,镉亚细胞分布,H21,=E21*10/B21/100
+fraction_organelle,root,B1,B1-3,0.865022036043437,workbook mg/kg fresh sample,镉亚细胞分布,I21,=F21*10/B21/100
+fraction_soluble,root,B1,B1-3,2.9638222608104,workbook mg/kg fresh sample,镉亚细胞分布,J21,=G21*10/B21/100
+fraction_wall,root,B2,B2-1,45.4113827497196,workbook mg/kg fresh sample,镉亚细胞分布,H22,=E22*10/B22/100
+fraction_organelle,root,B2,B2-1,0.404499544251886,workbook mg/kg fresh sample,镉亚细胞分布,I22,=F22*10/B22/100
+fraction_soluble,root,B2,B2-1,2.64968229600101,workbook mg/kg fresh sample,镉亚细胞分布,J22,=G22*10/B22/100
+fraction_wall,root,B2,B2-2,42.9228771588416,workbook mg/kg fresh sample,镉亚细胞分布,H23,=E23*10/B23/100
+fraction_organelle,root,B2,B2-2,0.437666406258301,workbook mg/kg fresh sample,镉亚细胞分布,I23,=F23*10/B23/100
+fraction_soluble,root,B2,B2-2,3.05567298545224,workbook mg/kg fresh sample,镉亚细胞分布,J23,=G23*10/B23/100
+fraction_wall,root,B2,B2-3,46.227811985666,workbook mg/kg fresh sample,镉亚细胞分布,H24,=E24*10/B24/100
+fraction_organelle,root,B2,B2-3,0.356593169202935,workbook mg/kg fresh sample,镉亚细胞分布,I24,=F24*10/B24/100
+fraction_soluble,root,B2,B2-3,2.35576884564086,workbook mg/kg fresh sample,镉亚细胞分布,J24,=G24*10/B24/100
+fraction_wall,shoot,CK,CK-1,11.9887425315463,workbook mg/kg fresh sample,镉亚细胞分布,L28,=I28*10/H28/100
+fraction_organelle,shoot,CK,CK-1,1.06260118659796,workbook mg/kg fresh sample,镉亚细胞分布,M28,=J28*10/H28/100
+fraction_soluble,shoot,CK,CK-1,2.33303365026492,workbook mg/kg fresh sample,镉亚细胞分布,N28,=K28*10/H28/100
+fraction_wall,shoot,CK,CK-2,11.6976643151209,workbook mg/kg fresh sample,镉亚细胞分布,L29,=I29*10/H29/100
+fraction_organelle,shoot,CK,CK-2,1.06938382878672,workbook mg/kg fresh sample,镉亚细胞分布,M29,=J29*10/H29/100
+fraction_soluble,shoot,CK,CK-2,2.28171821751408,workbook mg/kg fresh sample,镉亚细胞分布,N29,=K29*10/H29/100
+fraction_wall,shoot,CK,CK-3,11.4028851225833,workbook mg/kg fresh sample,镉亚细胞分布,L30,=I30*10/H30/100
+fraction_organelle,shoot,CK,CK-3,1.10921760587326,workbook mg/kg fresh sample,镉亚细胞分布,M30,=J30*10/H30/100
+fraction_soluble,shoot,CK,CK-3,2.41018573657423,workbook mg/kg fresh sample,镉亚细胞分布,N30,=K30*10/H30/100
+fraction_wall,shoot,CK,CK-4,10.1339187705818,workbook mg/kg fresh sample,镉亚细胞分布,L31,=I31*10/H31/100
+fraction_organelle,shoot,CK,CK-4,1.10527630595812,workbook mg/kg fresh sample,镉亚细胞分布,M31,=J31*10/H31/100
+fraction_soluble,shoot,CK,CK-4,2.76970631647886,workbook mg/kg fresh sample,镉亚细胞分布,N31,=K31*10/H31/100
+fraction_wall,shoot,B1,B1-1,23.7536708228341,workbook mg/kg fresh sample,镉亚细胞分布,L32,=I32*10/H32/100
+fraction_organelle,shoot,B1,B1-1,0.707698781704395,workbook mg/kg fresh sample,镉亚细胞分布,M32,=J32*10/H32/100
+fraction_soluble,shoot,B1,B1-1,3.29386848780716,workbook mg/kg fresh sample,镉亚细胞分布,N32,=K32*10/H32/100
+fraction_wall,shoot,B1,B1-2,20.5962104282179,workbook mg/kg fresh sample,镉亚细胞分布,L33,=I33*10/H33/100
+fraction_organelle,shoot,B1,B1-2,0.843123795855078,workbook mg/kg fresh sample,镉亚细胞分布,M33,=J33*10/H33/100
+fraction_soluble,shoot,B1,B1-2,3.22593659783873,workbook mg/kg fresh sample,镉亚细胞分布,N33,=K33*10/H33/100
+fraction_wall,shoot,B1,B1-3,20.9646096534475,workbook mg/kg fresh sample,镉亚细胞分布,L34,=I34*10/H34/100
+fraction_organelle,shoot,B1,B1-3,0.651577517276611,workbook mg/kg fresh sample,镉亚细胞分布,M34,=J34*10/H34/100
+fraction_soluble,shoot,B1,B1-3,3.22808883604889,workbook mg/kg fresh sample,镉亚细胞分布,N34,=K34*10/H34/100
+fraction_wall,shoot,B1,B1-4,24.3546380538404,workbook mg/kg fresh sample,镉亚细胞分布,L35,=I35*10/H35/100
+fraction_organelle,shoot,B1,B1-4,0.881714074130982,workbook mg/kg fresh sample,镉亚细胞分布,M35,=J35*10/H35/100
+fraction_soluble,shoot,B1,B1-4,3.37586429381441,workbook mg/kg fresh sample,镉亚细胞分布,N35,=K35*10/H35/100
+fraction_wall,shoot,B2,B2-1,31.131506892685,workbook mg/kg fresh sample,镉亚细胞分布,L36,=I36*10/H36/100
+fraction_organelle,shoot,B2,B2-1,0.574667992392083,workbook mg/kg fresh sample,镉亚细胞分布,M36,=J36*10/H36/100
+fraction_soluble,shoot,B2,B2-1,4.43534693886987,workbook mg/kg fresh sample,镉亚细胞分布,N36,=K36*10/H36/100
+fraction_wall,shoot,B2,B2-2,34.4989403373712,workbook mg/kg fresh sample,镉亚细胞分布,L37,=I37*10/H37/100
+fraction_organelle,shoot,B2,B2-2,0.483842409147515,workbook mg/kg fresh sample,镉亚细胞分布,M37,=J37*10/H37/100
+fraction_soluble,shoot,B2,B2-2,5.33645647005547,workbook mg/kg fresh sample,镉亚细胞分布,N37,=K37*10/H37/100
+fraction_wall,shoot,B2,B2-3,33.1543531021093,workbook mg/kg fresh sample,镉亚细胞分布,L38,=I38*10/H38/100
+fraction_organelle,shoot,B2,B2-3,0.478497043508958,workbook mg/kg fresh sample,镉亚细胞分布,M38,=J38*10/H38/100
+fraction_soluble,shoot,B2,B2-3,4.71394184096726,workbook mg/kg fresh sample,镉亚细胞分布,N38,=K38*10/H38/100
+fraction_wall,shoot,B2,B2-4,31.9715810693178,workbook mg/kg fresh sample,镉亚细胞分布,L39,=I39*10/H39/100
+fraction_organelle,shoot,B2,B2-4,0.565577037613964,workbook mg/kg fresh sample,镉亚细胞分布,M39,=J39*10/H39/100
+fraction_soluble,shoot,B2,B2-4,5.25721125211894,workbook mg/kg fresh sample,镉亚细胞分布,N39,=K39*10/H39/100

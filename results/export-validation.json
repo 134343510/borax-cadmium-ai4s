@@ -1,0 +1,90 @@
+{
+  "figures": [
+    {
+      "figure": "fig1-growth-cadmium",
+      "pdf_pages": 1,
+      "width_mm": 183,
+      "pdf_fonts": [
+        {
+          "name": "/BHPUCF+DejaVuSans-Bold",
+          "embedded": true
+        },
+        {
+          "name": "/COOFVO+DejaVuSans",
+          "embedded": true
+        }
+      ],
+      "png_dpi": [
+        450.0118,
+        450.0118
+      ],
+      "pdf_text_extractable": true
+    },
+    {
+      "figure": "fig2-oxidative-stress",
+      "pdf_pages": 1,
+      "width_mm": 183,
+      "pdf_fonts": [
+        {
+          "name": "/EYIZPP+DejaVuSans-Bold",
+          "embedded": true
+        },
+        {
+          "name": "/JOHGRU+DejaVuSans",
+          "embedded": true
+        }
+      ],
+      "png_dpi": [
+        450.0118,
+        450.0118
+      ],
+      "pdf_text_extractable": true
+    },
+    {
+      "figure": "fig3-fraction-shares",
+      "pdf_pages": 1,
+      "width_mm": 183,
+      "pdf_fonts": [
+        {
+          "name": "/BHPUCF+DejaVuSans-Bold",
+          "embedded": true
+        },
+        {
+          "name": "/GYLBLX+DejaVuSans",
+          "embedded": true
+        }
+      ],
+      "png_dpi": [
+        450.0118,
+        450.0118
+      ],
+      "pdf_text_extractable": true
+    },
+    {
+      "figure": "fig4-boron",
+      "pdf_pages": 1,
+      "width_mm": 183,
+      "pdf_fonts": [
+        {
+          "name": "/MWOAYY+DejaVuSans-Bold",
+          "embedded": true
+        },
+        {
+          "name": "/EFVLVV+DejaVuSans",
+          "embedded": true
+        }
+      ],
+      "png_dpi": [
+        450.0118,
+        450.0118
+      ],
+      "pdf_text_extractable": true
+    }
+  ],
+  "grayscale_preview_generated": true,
+  "status": "passed",
+  "colour_simulations_generated": [
+    "protanopia",
+    "deuteranopia"
+  ]
+}

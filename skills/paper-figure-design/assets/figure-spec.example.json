@@ -1,0 +1,32 @@
+{
+  "figure_id": "fig-example",
+  "claim": "教学示例。用配对点线与区间检查处理前后读数的变化。",
+  "palette": {
+    "Before": "#666666",
+    "After": "#0072B2"
+  },
+  "panels": [
+    {
+      "id": "a",
+      "mark": "line",
+      "evidence": "模拟的同一受试者处理前后读数，用于展示个体轨迹。",
+      "x": {"label": "Condition", "scale": "categorical"},
+      "y": {"label": "Response (AU)", "unit": "AU", "scale": "linear", "limits": [0, 12]},
+      "connects_observations": true,
+      "pairing_verified": true,
+      "group_colours": {"Before": "#666666", "After": "#0072B2"}
+    },
+    {
+      "id": "b",
+      "mark": "interval",
+      "evidence": "模拟数据上的受试者内差值及区间。",
+      "x": {"label": "Comparison", "scale": "categorical"},
+      "y": {"label": "Paired difference (AU)", "unit": "AU", "scale": "linear", "limits": [-5, 5]},
+      "inference": true,
+      "independent_unit": "participant",
+      "analysis_unit": "participant",
+      "error_bars": true,
+      "interval_definition": "95% confidence interval of the mean participant-level paired difference"
+    }
+  ]
+}

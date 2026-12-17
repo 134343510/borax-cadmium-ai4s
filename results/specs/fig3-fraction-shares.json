@@ -1,0 +1,127 @@
+{
+  "figure_id": "fig3-fraction-shares",
+  "claim": "Measured pot responses and their uncertainty, interpreted within the assay and metadata limitations.",
+  "palette": {
+    "CK": "#697571",
+    "B1": "#0072B2",
+    "B2": "#D55E00"
+  },
+  "panels": [
+    {
+      "id": "a",
+      "mark": "dot",
+      "evidence": "data/observations.csv and results/analysis.json, fraction_wall_share, root",
+      "x": {
+        "label": "Treatment",
+        "scale": "categorical"
+      },
+      "y": {
+        "label": "fraction_wall_share (% of recovered Cd)",
+        "unit": "% of recovered Cd",
+        "scale": "linear",
+        "limits": [
+          0,
+          100
+        ]
+      },
+      "group_colours": {
+        "CK": "#697571",
+        "B1": "#0072B2",
+        "B2": "#D55E00"
+      },
+      "inference": false,
+      "independent_unit": "pot",
+      "analysis_unit": "pot",
+      "error_bars": true,
+      "interval_definition": "SD of recovered fraction proportions across recorded pots",
+      "shared_y_group": "fraction_wall_share"
+    },
+    {
+      "id": "b",
+      "mark": "dot",
+      "evidence": "data/observations.csv and results/analysis.json, fraction_wall_share, shoot",
+      "x": {
+        "label": "Treatment",
+        "scale": "categorical"
+      },
+      "y": {
+        "label": "fraction_wall_share (% of recovered Cd)",
+        "unit": "% of recovered Cd",
+        "scale": "linear",
+        "limits": [
+          0,
+          100
+        ]
+      },
+      "group_colours": {
+        "CK": "#697571",
+        "B1": "#0072B2",
+        "B2": "#D55E00"
+      },
+      "inference": false,
+      "independent_unit": "pot",
+      "analysis_unit": "pot",
+      "error_bars": true,
+      "interval_definition": "SD of recovered fraction proportions across recorded pots",
+      "shared_y_group": "fraction_wall_share"
+    },
+    {
+      "id": "c",
+      "mark": "dot",
+      "evidence": "data/observations.csv and results/analysis.json, fraction_organelle_share, root",
+      "x": {
+        "label": "Treatment",
+        "scale": "categorical"
+      },
+      "y": {
+        "label": "fraction_organelle_share (% of recovered Cd)",
+        "unit": "% of recovered Cd",
+        "scale": "linear",
+        "limits": [
+          0,
+          10
+        ]
+      },
+      "group_colours": {
+        "CK": "#697571",
+        "B1": "#0072B2",
+        "B2": "#D55E00"
+      },
+      "inference": false,
+      "independent_unit": "pot",
+      "analysis_unit": "pot",
+      "error_bars": true,
+      "interval_definition": "SD of recovered fraction proportions across recorded pots",
+      "shared_y_group": "fraction_organelle_share"
+    },
+    {
+      "id": "d",
+      "mark": "dot",
+      "evidence": "data/observations.csv and results/analysis.json, fraction_organelle_share, shoot",
+      "x": {
+        "label": "Treatment",
+        "scale": "categorical"
+      },
+      "y": {
+        "label": "fraction_organelle_share (% of recovered Cd)",
+        "unit": "% of recovered Cd",
+        "scale": "linear",
+        "limits": [
+          0,
+          10
+        ]
+      },
+      "group_colours": {
+        "CK": "#697571",
+        "B1": "#0072B2",
+        "B2": "#D55E00"
+      },
+      "inference": false,
+      "independent_unit": "pot",
+      "analysis_unit": "pot",
+      "error_bars": true,
+      "interval_definition": "SD of recovered fraction proportions across recorded pots",
+      "shared_y_group": "fraction_organelle_share"
+    }
+  ]
+}

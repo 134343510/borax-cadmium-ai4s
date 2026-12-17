@@ -1,0 +1,38 @@
+{
+  "skill": "paper-figure-design",
+  "scope": "Declared design rules only. Source-data and rendered-file checks are recorded separately.",
+  "figures": [
+    {
+      "figure": "fig1-growth-cadmium",
+      "findings": []
+    },
+    {
+      "figure": "fig2-oxidative-stress",
+      "findings": []
+    },
+    {
+      "figure": "fig3-fraction-shares",
+      "findings": []
+    },
+    {
+      "figure": "fig4-boron",
+      "findings": []
+    }
+  ],
+  "unresolved_data_issues": [
+    {
+      "id": "A5",
+      "severity": "待核对",
+      "title": "超氧阴离子的量纲",
+      "evidence": "工作簿 E1 标注 µmol/g FW，论文结果段使用 U/g FW。",
+      "action": "图中保留工作簿单位并加标记；数值比较与单位核对情况一并说明。"
+    },
+    {
+      "id": "A6",
+      "severity": "待核对",
+      "title": "亚细胞绝对量的定量与回收率",
+      "evidence": "整体 Cd 来自干样，亚细胞组分按鲜样质量归一化。地上部各组分之和与整体干样浓度的数量级关系还需原始定容、稀释和校准记录解释。",
+      "action": "展示恢复组分内部的构成比，保留 63 个组分测量值供核查；绝对量的物料平衡结论暂待核对。"
+    }
+  ]
+}
